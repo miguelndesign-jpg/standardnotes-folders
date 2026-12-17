@@ -1,5 +1,5 @@
-const APP_KEY = "com.yourname.folders";
-const KNOWN_KEY = "com.yourname.folders.known";
+const APP_KEY = "com.miguelndesign-jpg.folders";
+const KNOWN_KEY = "com.miguelndesign-jpg.folders.known";
 
 const api = new SNApi();
 let currentNote = null;
